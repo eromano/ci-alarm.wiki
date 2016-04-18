@@ -2,3 +2,6 @@
 <p align="center">
   <img title="ci alarm" src='https://github.com/eromano/ci-alarm/blob/master/ci-alarm-logo.png' />
 </p>
+
+ * [Command List](https://github.com/eromano/ci-alarm/wiki/Command-List)
+
