@@ -4,4 +4,4 @@
 </p>
 
  * [Command List](https://github.com/eromano/ci-alarm/wiki/Command-List) 
- * [Deploy on Heroku](https://github.com/eromano/ci-alarm/wiki/deploy-heroku)
+ * [Deploy on Heroku](https://github.com/eromano/ci-alarm/wiki/Deploy-on-heroku)
