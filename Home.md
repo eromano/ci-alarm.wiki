@@ -5,3 +5,4 @@
 
  * [Command List](https://github.com/eromano/ci-alarm/wiki/Command-List) 
  * [Deploy on Heroku](https://github.com/eromano/ci-alarm/wiki/Deploy-to-heroku)
+ * [Set up CI-ALARM on your Raspberry-Pi](https://github.com/eromano/ci-alarm/wiki/Set-up--CI-ALARM-on-your-Raspberry-Pi)
