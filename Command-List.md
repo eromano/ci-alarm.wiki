@@ -22,3 +22,7 @@
 * To view info about a project
 
     ```@BotName info "[repository name|repository slugName]" ```
+
+* To view the status about all your repository
+
+    ```@BotName report" ```
